@@ -9,7 +9,7 @@ export const profile = {
   intro: 'I’m Bannu, building fast, simple apps and documenting the world through photography.',
   location: 'India', email: 'bannugaduu@gamil.com',
   links: { discord: 'https://discord.gg/bwm8BDtJ4n', instagram: 'https://www.instagram.com/bannu5424u?jplx=MThzcnA3azhxY3llag==' },
-  resumePdf: '', portrait: { src: '/assets/bannu-profile.png', srcSet: '/assets/bannu-profile.png', alt: 'Portrait of Bannu' }, interests: ['Photography', 'Fast UI', 'Mobile & desktop apps'],
+  resumePdf: '', portrait: { src: `${import.meta.env.BASE_URL}assets/bannu-profile.png`, srcSet: `${import.meta.env.BASE_URL}assets/bannu-profile.png`, alt: 'Portrait of Bannu' }, interests: ['Photography', 'Fast UI', 'Mobile & desktop apps'],
 };
 export const education = [{ school: 'Independent Learning', place: 'Online', degree: 'App Development & Photography', period: 'Ongoing', score: 'Building in public' }];
 export const experience = [{ company: 'Independent Projects', role: 'Developer & Photographer', place: 'Bannu Digital', period: 'Now building', points: ['Designing simple, fast interfaces for mobile and desktop.', 'Exploring app development and ImGui-based UI work.', 'Creating and sharing photography with a personal point of view.'] }];
