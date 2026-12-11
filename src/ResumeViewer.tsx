@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { achievements, certifications, education, experience, profile, projects, skillCategories } from './data/portfolio';
 import { EASE, Magnetic, SectionHeading } from './components/fx';
 
-/** THE FULL STORY — a designed resume preview plus view / download actions. */
+/** The Full Story — a portfolio summary. */
 export default function ResumeSection({ onView }: { onView: () => void }) {
   return (
     <>
@@ -22,7 +22,7 @@ export default function ResumeSection({ onView }: { onView: () => void }) {
         <div className="lg:sticky lg:top-28 lg:self-start">
           <p className="font-serif text-3xl italic leading-tight text-bone">Every episode, on one page.</p>
           <p className="mt-3 text-sm leading-relaxed text-mist">
-            Education, training, projects, achievements and {certifications.length} certifications — view it here or take a copy with you.
+            A quick overview of Bannu’s projects, skills and creative work.
           </p>
           <div className="mt-6 flex flex-col gap-3">
             <Magnetic className="w-full">
@@ -32,25 +32,15 @@ export default function ResumeSection({ onView }: { onView: () => void }) {
                 onClick={onView}
                 className="flex min-h-12 w-full items-center justify-center gap-2 rounded-md bg-bone px-6 text-[15px] font-bold text-ink transition hover:bg-white"
               >
-                ▶ View Resume
+                ▶ View Profile
               </button>
-            </Magnetic>
-            <Magnetic className="w-full">
-              <a
-                href={profile.resumePdf}
-                download="Sushmita_Dasari_Resume.pdf"
-                data-cursor="link"
-                className="glass flex min-h-12 w-full items-center justify-center gap-2 rounded-md px-6 text-[15px] font-semibold text-bone transition hover:bg-white/15"
-              >
-                ⤓ Download Resume
-              </a>
             </Magnetic>
           </div>
           <dl className="mt-8 grid grid-cols-3 gap-px overflow-hidden rounded-xl bg-white/10 text-center">
             {[
               { v: education[0].score.replace('CGPA ', ''), k: 'CGPA' },
               { v: String(projects.length), k: 'Originals' },
-              { v: String(certifications.length), k: 'Certs' },
+              { v: '∞', k: 'Ideas' },
             ].map((s) => (
               <div key={s.k} className="bg-ink-2 px-2 py-4">
                 <dd className="font-display text-3xl leading-none text-bone">{s.v}</dd>
