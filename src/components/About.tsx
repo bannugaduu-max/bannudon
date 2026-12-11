@@ -1,12 +1,12 @@
 import { motion } from 'framer-motion';
-import { education, experience, profile } from '../data/portfolio';
+import { experience, profile } from '../data/portfolio';
 import { EASE, SectionHeading, Tilt } from './fx';
 
 export default function About() {
   const facts = [
-    { k: 'Now', v: 'B.Tech', s: `${education[0].school} · ${education[0].score}` },
+    { k: 'Now', v: 'Building apps', s: 'JustMusic · Panel UI' },
     { k: 'Training', v: `${experience[0].role}, ${experience[0].company}`, s: experience[0].period },
-    { k: 'Primary stack', v: 'React · Node.js', s: 'with PostgreSQL, Docker' },
+    { k: 'Primary focus', v: 'ImGui · C++ · UI', s: 'Simple interfaces with fast response' },
     { k: 'Based in', v: profile.location, s: 'India' },
   ];
 
@@ -23,7 +23,7 @@ export default function About() {
         >
         <Tilt max={5} className="rounded-2xl">
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl ring-1 ring-white/10">
-            <div className="absolute inset-0 bg-[radial-gradient(80%_60%_at_50%_30%,#5a0b1b,#14060a_60%,#07070a)]" />
+            <div className="absolute inset-0 bg-[radial-gradient(80%_60%_at_50%_30%,#075985,#061a33_60%,#020617)]" />
             <div className="absolute inset-0 opacity-50 [background-image:repeating-linear-gradient(90deg,rgba(255,255,255,0.03)_0px,rgba(255,255,255,0.03)_1px,transparent_1px,transparent_28px)]" />
             <img
               src={`${import.meta.env.BASE_URL}assets/bannu-profile.png`}
