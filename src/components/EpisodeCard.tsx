@@ -18,6 +18,8 @@ export default function EpisodeCard({ episode, index }: { episode: Episode; inde
             <div className="absolute inset-0 transition-transform duration-[1.2s] ease-[var(--ease-cine)] group-hover:scale-110">
               {episode.title === 'The Panel UI' ? (
                 <img src="https://img.youtube.com/vi/edazfwQMYgs/hqdefault.jpg" alt="Panel UI YouTube thumbnail" className="h-full w-full object-cover" />
+              ) : episode.title === 'JustMusic' ? (
+                <img src={`${import.meta.env.BASE_URL}assets/justmusic.png`} alt="JustMusic project artwork" className="h-full w-full object-cover" />
               ) : (
                 <PosterBackdrop palette={episode.palette}>
                   <span className="absolute -bottom-6 right-2 font-display text-[7.5rem] leading-none text-white/[0.09]">{ep}</span>
