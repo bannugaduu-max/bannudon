@@ -29,7 +29,11 @@ export default function ProjectCard({ project, index, onOpen }: { project: Proje
         >
           <motion.div layoutId={`art-${project.id}`} className="absolute inset-0 overflow-hidden rounded-2xl">
             <div className="absolute inset-0 transition-transform duration-[1.4s] ease-[var(--ease-cine)] group-hover:scale-[1.07]">
-              <ProjectArt project={project} />
+              {project.thumbnail ? (
+                <img src={project.thumbnail} alt={`${project.title} thumbnail`} className="h-full w-full object-cover" />
+              ) : (
+                <ProjectArt project={project} />
+              )}
             </div>
           </motion.div>
 

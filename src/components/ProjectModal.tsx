@@ -52,7 +52,11 @@ export default function ProjectModal({ project, onClose, onSwitch }: { project: 
           {/* billboard */}
           <div className="relative h-[52vh] min-h-[340px] overflow-hidden sm:rounded-t-2xl">
             <motion.div layoutId={`art-${project.id}`} className="absolute inset-0" transition={{ duration: 0.7, ease: EASE }}>
-              <ProjectArt project={project} />
+              {project.thumbnail ? (
+                <img src={project.thumbnail} alt={`${project.title} thumbnail`} className="h-full w-full object-cover" />
+              ) : (
+                <ProjectArt project={project} />
+              )}
             </motion.div>
             <div className="absolute inset-0 bg-gradient-to-t from-ink-2 via-ink-2/30 to-transparent" />
             <button
